@@ -1,0 +1,9 @@
+{
+ "version": "3.8.1",
+ "board": "ttgov21new",
+ "size": 1557568,
+ "sha256": "efa8b5ca6538acb85c611dabbc0496c6b88c74bb6ba2efc45804208888d1e05b",
+ "url": "https://raw.githubusercontent.com/vittrubak/paxcounter-firmware/main/firmware/ttgov21new_3.8.1.bin",
+ "interval": 300,
+ "sig": "MEUCIAwNMpxarYnjMG4/qwu/805Ir8qYibDlmhyUrz/wdZVaAiEAkhpZnnaIcBfmj5cgHxSk6n+/PggIeUDn2UT2B6lRH2g="
+}
