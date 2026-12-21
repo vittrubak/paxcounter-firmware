@@ -1,9 +1,9 @@
 {
- "version": "3.8.3",
+ "version": "3.8.4",
  "board": "ttgov21new",
  "size": 1557568,
- "sha256": "8c9b713dc2169c282783b597e609951048a17ce96f7b18bfd24093fc4229d6c8",
- "url": "https://raw.githubusercontent.com/vittrubak/paxcounter-firmware/main/firmware/ttgov21new_3.8.3.bin",
+ "sha256": "868e74bb545349dd6a4b7ea550d2abaf701e923512cd27b15400d73242e31128",
+ "url": "https://raw.githubusercontent.com/vittrubak/paxcounter-firmware/main/firmware/ttgov21new_3.8.4.bin",
  "interval": 300,
- "sig": "MEYCIQD8bypJXvwPlM4+ryLz/K5op4UTsXaFbu1KnxPvYBB+MQIhAMkN5Wm88EBAsli1Rsop/2WOFKC+Yzkks66XkwNduxb2"
+ "sig": "MEYCIQCqkQlnpafiDtOf3Hb7gJqxdHg+jozM1JVRXTKnqwoW9AIhAJJwZa62T2H003w/FmBO32BI91oA6VBmQM1day7ZC81F"
 }
